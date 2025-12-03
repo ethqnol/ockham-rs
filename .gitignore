@@ -1,0 +1,36 @@
+# Rust
+target/
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Benchmarks
+criterion/
+
+# Coverage reports
+*.profraw
+lcov.info
+coverage/
+
+# Documentation build
+docs/book/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Logs
+*.log
+
+# Local configuration
+.env
+local.toml
