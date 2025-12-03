@@ -1,7 +1,4 @@
 # Ockham - OR toolkit
-
-[![CI](https://github.com/yourusername/ockham-rs/workflows/CI/badge.svg)](https://github.com/yourusername/ockham-rs/actions)
-[![codecov](https://codecov.io/gh/yourusername/ockham-rs/branch/main/graph/badge.svg)](https://codecov.io/gh/yourusername/ockham-rs)
 [![Crates.io](https://img.shields.io/crates/v/ockham.svg)](https://crates.io/crates/ockham)
 [![Documentation](https://docs.rs/ockham/badge.svg)](https://docs.rs/ockham)
 
@@ -227,4 +224,3 @@ cargo bench
 ## License
 
 Licensed under MIT license ([LICENSE-MIT](LICENSE-MIT) or http://opensource.org/licenses/MIT)
-
