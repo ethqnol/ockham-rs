@@ -74,7 +74,7 @@ cargo run --example production_planning
 cargo run --example diet_problem
 ```
 
-## 🏗️ Problem Modeling
+## Problem Modeling
 
 ### Variables
 
@@ -223,4 +223,4 @@ cargo bench
 
 ## License
 
-Licensed under MIT license ([LICENSE-MIT](LICENSE-MIT) or http://opensource.org/licenses/MIT)
+Licensed under MIT license (http://opensource.org/licenses/MIT)

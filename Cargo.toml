@@ -1,11 +1,11 @@
 [package]
 name = "ockham"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 authors = ["ockham contributors"]
 description = "A comprehensive Operations Research toolkit for linear programming, optimization, and mathematical modeling"
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/example/ockham-rs"
+repository = "https://github.com/ethqnol/ockham-rs"
 keywords = ["optimization", "linear-programming", "operations-research", "simplex", "solver"]
 categories = ["algorithms", "mathematics", "science"]
 readme = "README.md"
